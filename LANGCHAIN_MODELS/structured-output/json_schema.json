@@ -6,5 +6,5 @@
     "name": "string",
     "age": "integer"
 },
-  "required":["name"],
+  "required":["name"]
 }
