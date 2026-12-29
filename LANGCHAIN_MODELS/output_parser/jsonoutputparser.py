@@ -9,7 +9,7 @@ model = ChatGoogleGenerativeAI(model = "gemini-3.1-flash-lite", temperature = 1.
 parser = JsonOutputParser()
 
 template = PromptTemplate(
-  template = "Give me the name, age and city of a fictional person \n {format_instruction}",
+  template = "Give me 5 fact about {topic} \n {format_instruction}",
   input_variables = [],
   partial_variables ={'format_instruction': parser.get_format_instructions()}
 )
@@ -25,7 +25,7 @@ template = PromptTemplate(
 
 chain = template | model | parser
 
-result = chain.invoke({})
+result = chain.invoke({'topic':'black hole'})
 
 print(result)
 
