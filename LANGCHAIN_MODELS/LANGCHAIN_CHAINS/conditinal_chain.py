@@ -43,6 +43,6 @@ branch_chain = RunnableBranch(
 
 chain = classifier_chain | branch_chain
 
-print(chain.invoke({"feedback": " this is a terrible phone"}))
+print(chain.invoke({"feedback": " this is an incredible phone"}))
 
 chain.get_graph().print_ascii()
